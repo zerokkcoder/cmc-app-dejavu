@@ -8,23 +8,6 @@
       "is_fiat": 0,
       "quotes": [
         {
-          "timestamp": "2023-11-05T00:00:00.000Z",
-          "quote": {
-            "USD": {
-              "price": 35090.01302136603,
-              "percent_change_1h": -0.294708790144,
-              "percent_change_24h": 1.01821256819,
-              "percent_change_7d": 2.935346798701,
-              "percent_change_30d": 28.009106624442,
-              "volume_24h": 9561040103.25,
-              "market_cap": 685425049680.7308,
-              "circulating_supply": 19533337,
-              "total_supply": 19533337,
-              "timestamp": "2023-11-05T00:00:00.000Z"
-            }
-          }
-        },
-        {
           "timestamp": "2023-11-06T00:00:00.000Z",
           "quote": {
             "USD": {
@@ -19029,15 +19012,32 @@
               "timestamp": "2026-11-27T00:00:00.000Z"
             }
           }
+        },
+        {
+          "timestamp": "2026-11-28T00:00:00.000Z",
+          "quote": {
+            "USD": {
+              "price": 59866.06589026487,
+              "percent_change_1h": 0.294674205751,
+              "percent_change_24h": -1.041197846491,
+              "percent_change_7d": 1.808530290958,
+              "percent_change_30d": -26.32960253842,
+              "volume_24h": 32028527450.46,
+              "market_cap": 1204381023625.407,
+              "circulating_supply": 20117925,
+              "total_supply": 20117925,
+              "timestamp": "2026-11-28T00:00:00.000Z"
+            }
+          }
         }
       ]
     }
   },
   "status": {
-    "timestamp": "2026-11-28T11:55:20.761Z",
+    "timestamp": "2026-11-29T12:04:37.083Z",
     "error_code": 0,
     "error_message": null,
-    "elapsed": 73,
+    "elapsed": 84,
     "credit_count": 12,
     "notice": null
   }
