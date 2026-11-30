@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T12:04:39.991Z",
-  "coverageStart": "2023-12-06",
-  "coverageEnd": "2026-11-28",
+  "generatedAt": "2026-11-30T13:52:39.508Z",
+  "coverageStart": "2023-12-07",
+  "coverageEnd": "2026-11-29",
   "alignedDays": 1089,
   "totalCredits": 349,
   "keyPlan": "Startup",
@@ -12,8 +12,8 @@
     "/v3/cryptocurrency/quotes/historical",
     "/v3/cryptocurrency/listings/latest",
     "/v1/global-metrics/quotes/latest",
-    "/v1/altcoin-season-index/historical",
     "/v3/fear-and-greed/latest",
+    "/v1/altcoin-season-index/historical",
     "/v3/index/cmc100-latest"
   ]
 }
