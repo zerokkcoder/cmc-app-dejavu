@@ -1,11 +1,11 @@
 {
   "data": {
-    "value": 5,
-    "update_time": "2026-12-04T04:23:10.029Z",
+    "value": 2,
+    "update_time": "2026-12-05T11:53:10.026Z",
     "value_classification": "Extreme fear"
   },
   "status": {
-    "timestamp": "2026-12-04T04:27:48.602Z",
+    "timestamp": "2026-12-05T12:07:58.310Z",
     "error_code": "0",
     "error_message": "",
     "elapsed": 3,
