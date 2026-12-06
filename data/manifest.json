@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T12:07:58.675Z",
-  "coverageStart": "2023-12-12",
-  "coverageEnd": "2026-12-04",
+  "generatedAt": "2026-12-06T12:04:25.157Z",
+  "coverageStart": "2023-12-13",
+  "coverageEnd": "2026-12-05",
   "alignedDays": 1089,
-  "totalCredits": 349,
+  "totalCredits": 354,
   "keyPlan": "Startup",
   "endpoints": [
     "/v1/key/info",
@@ -11,8 +11,8 @@
     "/v3/fear-and-greed/historical",
     "/v3/cryptocurrency/quotes/historical",
     "/v3/cryptocurrency/listings/latest",
-    "/v1/global-metrics/quotes/latest",
     "/v3/fear-and-greed/latest",
+    "/v1/global-metrics/quotes/latest",
     "/v1/altcoin-season-index/historical",
     "/v3/index/cmc100-latest"
   ]
