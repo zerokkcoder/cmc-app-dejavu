@@ -2,16 +2,6 @@
   "data": {
     "quotes": [
       {
-        "timestamp": "2023-11-16T00:00:00.000Z",
-        "quote": {
-          "USD": {
-            "timestamp": "2023-11-16T00:00:00.000Z",
-            "total_market_cap": 1440170833742.97,
-            "altcoin_market_cap": 699864180227.3
-          }
-        }
-      },
-      {
         "timestamp": "2023-11-17T00:00:00.000Z",
         "quote": {
           "USD": {
@@ -11190,14 +11180,24 @@
             "altcoin_market_cap": 766995722526.74
           }
         }
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00.000Z",
+        "quote": {
+          "USD": {
+            "timestamp": "2026-12-09T00:00:00.000Z",
+            "total_market_cap": 1717939752687.36,
+            "altcoin_market_cap": 766773144409.77
+          }
+        }
       }
     ]
   },
   "status": {
-    "timestamp": "2026-12-09T16:55:08.872Z",
+    "timestamp": "2026-12-10T18:26:08.883Z",
     "error_code": 0,
     "error_message": null,
-    "elapsed": 233,
+    "elapsed": 218,
     "credit_count": 12,
     "notice": null
   }
