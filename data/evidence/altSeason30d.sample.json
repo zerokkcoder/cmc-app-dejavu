@@ -3,11 +3,6 @@
     "timeframe": "30d",
     "points": [
       {
-        "timestamp": "2026-11-11T00:00:00Z",
-        "altcoin_index": 39,
-        "altcoin_marketcap": 968874231552.88
-      },
-      {
         "timestamp": "2026-11-12T00:00:00Z",
         "altcoin_index": 44,
         "altcoin_marketcap": 966386130573.56
@@ -149,16 +144,21 @@
       },
       {
         "timestamp": "2026-12-10T00:00:00Z",
-        "altcoin_index": 66,
+        "altcoin_index": 64,
         "altcoin_marketcap": 786657916771.47
+      },
+      {
+        "timestamp": "2026-12-11T00:00:00Z",
+        "altcoin_index": 63,
+        "altcoin_marketcap": 764979240734.01
       }
     ]
   },
   "status": {
-    "timestamp": "2026-12-10T18:26:11.564Z",
+    "timestamp": "2026-12-11T19:44:33.760Z",
     "error_code": 0,
     "error_message": null,
-    "elapsed": 34,
+    "elapsed": 6,
     "credit_count": 1,
     "notice": null
   }
